@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.4.0](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/compare/v1.3.0...v1.4.0) (2026-06-14)
+
+
+### Features
+
+* addingbug and task template ([#12](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/issues/12)) ([cbe44d8](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/commit/cbe44d811f873c28f371a5ce673e5c02d2fe48ef))
+* addingbug and task template ([#12](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/issues/12)) ([a5357dc](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/commit/a5357dc94957d71bdc67391768baf8853bc4dcc1))
+
+
+### Bug Fixes
+
+* add flyway-database-postgresql so Flyway supports PostgreSQL ([#15](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/issues/15)) ([#16](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/issues/16)) ([57d9bc1](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/commit/57d9bc166993177e2540c89ed5379888093cef61))
+
 ## [1.3.0](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/compare/v1.2.0...v1.3.0) (2026-06-14)
 
 
