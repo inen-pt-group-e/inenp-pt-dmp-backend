@@ -97,3 +97,6 @@ nodeSelector: {}
 tolerations: []
 
 affinity: {}
+
+# Extra environment variables (e.g. datasource injected by Crossplane)
+extraEnv: []
