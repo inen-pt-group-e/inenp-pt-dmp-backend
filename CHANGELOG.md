@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.0](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/compare/v1.2.0...v1.3.0) (2026-06-14)
+
+
+### Features
+
+* enable PostgreSQL datasource and publish Helm chart to GHCR ([#9](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/issues/9)) ([ea8fde0](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/commit/ea8fde0f49ddeb30e1ce2099ad3eceb5ab8af0e0))
+* enable PostgreSQL datasource and publish the Helm chart ([#9](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/issues/9)) ([6f0cbba](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/commit/6f0cbba7d64b8587ed62032cd0179d64e2cfeb21))
+
 ## [1.2.0](https://github.com/inen-pt-group-e/inenp-pt-dmp-backend/compare/v1.1.2...v1.2.0) (2026-06-03)
 
 
